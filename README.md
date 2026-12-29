@@ -42,6 +42,10 @@ PolicyTransaction (fact)
 
 ![Vehicle Risk Analysis](docs/screenshots/vehicle-risk.png)
 
+## Row-level security
+
+The report uses dynamic row-level security, so what a person sees depends on who is signed in rather than on a separate role for each agent or agency. Access is filtered at the agent and agency level, and those filters carry through the model to policies and their transactions. Tested with View As in Power BI Desktop.
+
 ## Data quality issues found & fixed
 
 This is the part I actually learned the most from, so it's worth calling out specifically rather than burying it:
@@ -54,7 +58,7 @@ This is the part I actually learned the most from, so it's worth calling out spe
 
 ## Tech
 
-- Power BI Desktop (Power Query / M, DAX)
+- Power BI Desktop (Power Query / M, DAX, row-level security)
 - Python (pandas, numpy) for generating and adjusting the source data
 
 ## Status
